@@ -6,11 +6,25 @@ header{
     background-color:#1F2937;
 }
 
+.header-main {
+    display: flex; /* Puts logo and nav on the same line */
+    justify-content: space-between; /* Puts logo on far left, links on far right */
+    align-items: center; /* Vertically centers the items */
+    padding: 20px;
+  }
+
 .logo{
     font-size:24px;
     color:#F9FAF8
 }
-.nav-links{
+
+.nav-links ul {
+    color:#E5E7EB;
     font-size:18px;
-    color:#E5E7EB
-}
+    display: flex; /* Puts the <li> links in a row instead of a stack */
+    list-style: none;
+    gap: 20px; /* Adjusts the space between each link */
+    margin: 0;
+    padding: 0;
+  }  
+
