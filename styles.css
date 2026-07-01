@@ -28,3 +28,8 @@ header{
     padding: 0;
   }  
 
+.header-text.title{
+    font-size:48px;
+    color:#F9FAF8;
+    font-weight: 900;
+}
