@@ -1,5 +1,5 @@
-*{
-    font-family:"Roboto",serif;
+body {
+    font-family:'Roboto',san-serif;
 }
 
 header{
@@ -15,7 +15,8 @@ header{
 
 .logo{
     font-size:24px;
-    color:#F9FAF8
+    color:#F9FAF8;
+    flex: 2 1 0%;
 }
 
 .nav-links ul {
@@ -24,12 +25,22 @@ header{
     display: flex; /* Puts the <li> links in a row instead of a stack */
     list-style: none;
     gap: 20px; /* Adjusts the space between each link */
-    margin: 0;
-    padding: 0;
+    
   }  
 
+.header-text{
+    display: flex; /* Puts logo and nav on the same line */
+    justify-content: space-between; /* Puts logo on far left, links on far right */
+    align-items: center; /* Vertically centers the items */
+    padding: 20px;
+}
 .header-text.title{
     font-size:48px;
     color:#F9FAF8;
     font-weight: 900;
+}
+
+.header-text.desc{
+    font-size:18px;
+    color:#E5E7EB;
 }
